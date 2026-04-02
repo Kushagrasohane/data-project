@@ -1,0 +1,6 @@
+customer_id,name,email,region,signup_date,is_valid_email
+3,Amit Kumar,,East,2023-03-10,False
+2,Jane Smith,jane@mail.com,South,,True
+4,Rahul Sharma,rahul@mail,West,,False
+1,John Doe Updated,john_new@example.com,North,,True
+5,Anita Verma,anita@mail.com,Unknown,,True

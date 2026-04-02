@@ -1,0 +1,5 @@
+customer_id,name,region,total_spend,churned
+1.0,John Doe Updated,North,50000.0,False
+4.0,Rahul Sharma,West,30000.0,False
+2.0,Jane Smith,South,20000.0,True
+5.0,Anita Verma,Unknown,20000.0,False
